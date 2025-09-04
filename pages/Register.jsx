@@ -1,0 +1,1 @@
+export default function Register() { return <h2>Strona rejestracji – TODO formularz</h2>; }
